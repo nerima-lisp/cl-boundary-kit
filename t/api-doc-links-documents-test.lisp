@@ -18,7 +18,7 @@
                    (let* ((link (subseq text (+ open 7) close))
                           (separator (search "::*" link))
                           (file (subseq link 0 separator))
-                          (target (merge-pathnames file source)))
+                          (target (merge-pathnames file (uiop:pathname-directory-pathname source))))
                      (unless (probe-file target)
                        (error "Missing link target ~A from ~A" link source))
                      (when separator
