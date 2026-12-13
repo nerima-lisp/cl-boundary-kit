@@ -1,0 +1,15 @@
+#+TITLE: Probe links
+[[file:probe.org][a]]
+[[file:probe.org::*Target][b]]
+[[file:probe.org::#target-id][c]]
+[[./probe.org][d]]
+[[./probe.org::*Target][e]]
+[[*Target][f]]
+[[#target-id][g]]
+[[https://github.com/nerima-lisp/cl-boundary-kit/blob/cl-boundary-kit/t09-anchor-probe/probe.org][h]]
+
+* Target
+:PROPERTIES:
+:CUSTOM_ID: target-id
+:END:
+Target content.

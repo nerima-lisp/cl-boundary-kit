@@ -1,0 +1,6 @@
+#+TITLE: Probe
+* Target
+:PROPERTIES:
+:CUSTOM_ID: target-id
+:END:
+Target content.
