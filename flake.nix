@@ -37,9 +37,11 @@
     # and cl-boundary-kit itself as lispDerivations instead of hand-rolled
     # pkgs.sbcl.buildASDFSystem calls.
     cl-nix-forge = {
-      url = "github:nerima-lisp/cl-nix-forge/v0.5.0";
+      url = "github:nerima-lisp/cl-nix-forge/c4927ed04cc7a3c064822687c8a9e9d277a3876e";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    orgsite.url = "github:nerima-lisp/orgsite/f0666e8583060a243d072bfc2a4fdbe5c6fdb9d1";
 
     treefmt-nix = {
       url = "github:numtide/treefmt-nix";
@@ -55,6 +57,7 @@
       cl-prolog-kit,
       cl-host-kit,
       cl-nix-forge,
+      orgsite,
       treefmt-nix,
       ...
     }:
@@ -110,34 +113,6 @@
         }
       );
 
-      mkDocs =
-        pkgs:
-        pkgs.stdenvNoCC.mkDerivation {
-          pname = "cl-boundary-kit-docs";
-          inherit version;
-          src = pkgs.lib.fileset.toSource {
-            root = ./docs;
-            fileset = pkgs.lib.fileset.unions [
-              ./docs/mkdocs.yml
-              ./docs/src
-            ];
-          };
-          nativeBuildInputs = [ pkgs.python3Packages.mkdocs-material ];
-          # Build fully offline: Material for MkDocs bundles all of its assets,
-          # so no network access is required inside the Nix sandbox. --strict
-          # promotes broken links and unlisted pages to build failures.
-          buildPhase = ''
-            runHook preBuild
-            mkdocs build --strict --config-file mkdocs.yml --site-dir "$out"
-            runHook postBuild
-          '';
-          dontInstall = true;
-          meta = {
-            description = "Rendered MkDocs (Material) documentation for cl-boundary-kit";
-            homepage = "https://github.com/nerima-lisp/cl-boundary-kit";
-            license = pkgs.lib.licenses.mit;
-          };
-        };
     in
     {
       packages = forAllSystems (
@@ -222,7 +197,17 @@
             cl-host-kit-runtime
           ]);
           test-sbcl = deps-sbcl;
-          docs = mkDocs pkgs;
+          docs = cl.mkOrgsiteDocs {
+            root = ./docs;
+            orgsite = orgsite.packages.${system}.default;
+            pname = "cl-boundary-kit-docs";
+            inherit version;
+            meta = {
+              description = "Documentation for cl-boundary-kit";
+              homepage = "https://github.com/nerima-lisp/cl-boundary-kit";
+              license = pkgs.lib.licenses.mit;
+            };
+          };
           default = cl-boundary-kit;
         }
       );
@@ -304,7 +289,7 @@
           # convention people remember to run.
           formatting = treefmtEval.${system}.config.build.check self;
 
-          # The docs package builds with `mkdocs --strict`, so a broken link or
+          # The docs package builds with orgsite, so a broken link or
           # a page missing from the nav fails the build. Without this check the
           # site is only ever built by the publish workflow, which runs after a
           # merge to main — so such a break surfaces as a failed deploy instead

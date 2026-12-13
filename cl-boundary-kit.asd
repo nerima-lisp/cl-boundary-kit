@@ -149,7 +149,7 @@
       (:file "testing-helpers-test")
       (:file "helpers-examples")
       (:file "helpers-api-doc")
-      (:file "helpers-api-markdown")
+      (:file "helpers-api-org")
       (:file "helpers-api-doc-search")
       (:file "helpers-api-fresh-sbcl")
       (:file "helpers-api-regression")

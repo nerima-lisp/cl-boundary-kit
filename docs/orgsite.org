@@ -1,0 +1,37 @@
+#+TITLE: cl-boundary-kit
+#+DESCRIPTION: Boundary-oriented testing utilities for Common Lisp — explicit protocols, recording wrappers, and deterministic test doubles for external effects.
+#+SITE_URL: https://nerima-lisp.github.io/cl-boundary-kit/
+#+REPO_URL: https://github.com/nerima-lisp/cl-boundary-kit
+
+- [[file:src/index.org][Home]]
+- [[file:src/getting-started.org][Getting Started]]
+- Guide
+  - [[file:src/guide/core-concepts.org][Core Concepts]]
+  - [[file:src/guide/composition.org][Composition and Context]]
+  - [[file:src/guide/filesystem-and-environment.org][Filesystem and Environment]]
+  - [[file:src/guide/time-and-randomness.org][Time and Randomness]]
+  - [[file:src/guide/process-network-and-dns.org][Process, Network, and DNS]]
+  - [[file:src/guide/observability.org][Logging, Metrics, and Console]]
+  - [[file:src/guide/state-and-storage.org][State and Storage]]
+  - [[file:src/guide/concurrency-control.org][Concurrency Control]]
+  - [[file:src/guide/messaging.org][Messaging]]
+  - [[file:src/guide/system-and-host.org][System and Host]]
+  - [[file:src/guide/testing-helpers.org][Assertions and Testing Helpers]]
+  - [[file:src/guide/examples.org][Examples]]
+  - [[file:src/guide/cookbook.org][Cookbook]]
+  - [[file:src/guide/faq.org][FAQ]]
+  - [[file:src/guide/design-notes.org][Design Non-Goals]]
+- Reference
+  - [[file:src/reference/architecture.org][Architecture]]
+  - [[file:src/reference/repository-layout.org][Repository Layout]]
+  - [[file:src/reference/compatibility.org][Compatibility]]
+  - [[file:src/reference/stability-policy.org][Documentation Scope]]
+- Project
+  - [[file:src/project/development.org][Development]]
+  - [[file:src/project/contributing.org][Contributing]]
+  - [[file:src/project/governance.org][Governance]]
+  - [[file:src/project/code-of-conduct.org][Code of Conduct]]
+  - [[file:src/project/support.org][Support]]
+  - [[file:src/project/security.org][Security]]
+  - [[file:src/project/roadmap.org][Roadmap]]
+  - [[file:src/project/release-process.org][Release Process]]
