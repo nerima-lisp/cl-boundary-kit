@@ -1,4 +1,8 @@
 #+TITLE: Probe links
+[[file:probe.org::*Two Words][i]]
+[[file:probe.org::*Two%20Words][ii]]
+[[file:docs/src/probe/deep.org::*Target][iii]]
+[[file:docs/src/probe/deep.org][iv]]
 [[file:probe.org][a]]
 [[file:probe.org::*Target][b]]
 [[file:probe.org::#target-id][c]]
