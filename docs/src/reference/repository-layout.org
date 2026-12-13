@@ -10,7 +10,7 @@ The repository root holds only the files that GitHub, ASDF, and the release tool
 - =flake.nix= pinned Nix build, test, report, and coverage entrypoints
 - =nix/= CI runner and coverage threshold tooling
 - =docs/= Org source for this documentation site
-- =README.md= landing page and quick start
+- =README.org= landing page and quick start
 - =LICENSE= MIT license terms
 
 There is no =CHANGELOG.md=. Release history is the GitHub Release description, which is the org's only canonical changelog.
@@ -18,14 +18,14 @@ There is no =CHANGELOG.md=. Release history is the GitHub Release description, w
 * Documentation
 Community health documents (contributing, conduct, governance, support, and security reporting) are also served org-wide from [[https://github.com/nerima-lisp/.github][nerima-lisp/.github]]; the pages here record the parts specific to this repository.
 
-- [[file:../guide/cookbook.org][=cookbook.md=]] pattern-oriented usage guide for supported flows
-- [[file:../guide/faq.org][=faq.md=]] user-facing decision points and contract clarifications
-- [[file:architecture.org][=architecture.md=]] layering model and design constraints
-- [[file:compatibility.org][=compatibility.md=]] checked verification workflows
-- [[file:../project/contributing.org][=contributing.md=]] change workflow and test expectations
-- [[file:../project/governance.org][=governance.md=]] maintainer decision model and contract surface
-- [[file:../project/code-of-conduct.org][=code-of-conduct.md=]] contributor behavior and reporting expectations
-- [[file:../project/support.org][=support.md=]] request routing and maintenance boundary
-- [[file:../project/release-process.org][=release-process.md=]] maintainer release checklist and evidence requirements
-- [[file:../project/roadmap.org][=roadmap.md=]] deferred work and non-goals
-- [[file:../project/security.org][=security.md=]] security reporting guidance
+- [[file:../guide/cookbook.org][=cookbook.org=]] pattern-oriented usage guide for supported flows
+- [[file:../guide/faq.org][=faq.org=]] user-facing decision points and contract clarifications
+- [[file:architecture.org][=architecture.org=]] layering model and design constraints
+- [[file:compatibility.org][=compatibility.org=]] checked verification workflows
+- [[file:../project/contributing.org][=contributing.org=]] change workflow and test expectations
+- [[file:../project/governance.org][=governance.org=]] maintainer decision model and contract surface
+- [[file:../project/code-of-conduct.org][=code-of-conduct.org=]] contributor behavior and reporting expectations
+- [[file:../project/support.org][=support.org=]] request routing and maintenance boundary
+- [[file:../project/release-process.org][=release-process.org=]] maintainer release checklist and evidence requirements
+- [[file:../project/roadmap.org][=roadmap.org=]] deferred work and non-goals
+- [[file:../project/security.org][=security.org=]] security reporting guidance

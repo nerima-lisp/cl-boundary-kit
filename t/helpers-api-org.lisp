@@ -34,10 +34,23 @@
 (defun markdown-section (document start-heading end-heading)
   (let* ((start (markdown-heading-position document start-heading))
          (content-start (and start (+ start (length start-heading))))
+         (level (position-if-not (lambda (char) (char= char #\*)) start-heading))
          (end (and content-start end-heading
                    (markdown-heading-position document end-heading :start content-start))))
-    (unless content-start
-      (error "Missing markdown heading ~S" start-heading))
+    (unless content-start (error "Missing Org heading ~S" start-heading))
+    (when (and end-heading (not end)) (error "Missing Org heading ~S" end-heading))
+    (unless end
+      (when (and level (plusp level))
+        (loop for line-start = (position #\Newline document :start content-start)
+                then (position #\Newline document :start (1+ line-start))
+              while line-start
+              for pos = (1+ line-start)
+              for stars = (loop for i from pos below (length document)
+                                while (char= #\* (char document i)) count i)
+              when (and (plusp stars) (<= stars level)
+                        (< (+ pos stars) (length document))
+                        (char= #\Space (char document (+ pos stars))))
+                do (setf end pos) (return))))
     (subseq document content-start (or end (length document)))))
 
 (defun line-code-item (line)

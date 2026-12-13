@@ -8,20 +8,20 @@
 (define-document-search-tests
   (:cases (readme-document-search-shared-cases))
   (readme-links-the-governance-documents-cookbook
-   :file "docs/src/reference/repository-layout.md"
-   :contains ("cookbook.md"))
+   :file "docs/src/reference/repository-layout.org"
+   :contains ("cookbook.org"))
   (readme-links-the-governance-documents-faq
-   :file "docs/src/reference/repository-layout.md"
-   :contains ("faq.md"))
+   :file "docs/src/reference/repository-layout.org"
+   :contains ("faq.org"))
   (readme-links-the-governance-documents-architecture
-   :file "docs/src/reference/repository-layout.md"
-   :contains ("architecture.md"))
+   :file "docs/src/reference/repository-layout.org"
+   :contains ("architecture.org"))
   (readme-links-the-governance-documents-governance
-   :file "docs/src/reference/repository-layout.md"
-   :contains ("governance.md"))
+   :file "docs/src/reference/repository-layout.org"
+   :contains ("governance.org"))
   (readme-links-the-governance-documents-code-of-conduct
-   :file "docs/src/reference/repository-layout.md"
-   :contains ("code-of-conduct.md"))
+   :file "docs/src/reference/repository-layout.org"
+   :contains ("code-of-conduct.org"))
   (readme-links-the-governance-documents-support
-   :file "docs/src/reference/repository-layout.md"
-   :contains ("support.md")))
+   :file "docs/src/reference/repository-layout.org"
+   :contains ("support.org")))

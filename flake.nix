@@ -349,8 +349,8 @@
           # (flake.nix's TEST-SBCL/DEPS-SBCL comment above). A bare pkgs.sbcl
           # here left `nix develop` unable to resolve `(asdf:load-system
           # :cl-weave)`, silently breaking the `nix develop` + `sbcl --script
-          # run-tests.lisp` workflow docs/src/project/development.md and
-          # README.md document as supported.
+          # run-tests.lisp` workflow docs/src/project/development.org and
+          # README.org document as supported.
           default = pkgs.mkShell {
             packages = [
               self.packages.${system}.deps-sbcl

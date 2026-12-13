@@ -1,7 +1,7 @@
 #+TITLE: Contributing
 =cl-boundary-kit= is intentionally small. Changes should keep the API explicit and the dependency surface minimal.
 
-Changes to documented public behavior should update the executable tests, relevant examples, and =README.md= in the same change.
+Changes to documented public behavior should update the executable tests, relevant examples, and =README.org= in the same change.
 
 * Workflow
 1. Make a focused change.
@@ -55,7 +55,7 @@ The documented REPL runner is =(asdf:load-system :cl-boundary-kit/test)= followe
 - Keep recording/fake variants simple and inspectable.
 - Do not add a new exported symbol unless it is part of the stable public API.
 - Update the relevant =docs/src= Guide page when the public API changes.
-- Update =docs/src/examples.md= when example files are added, removed, or renamed.
+- Update =docs/src/examples.org= when example files are added, removed, or renamed.
 - Update examples when a public API changes.
 - Update [[file:../reference/compatibility.org][Verification]] and [[file:release-process.org][Release Evidence]] when a change alters a checked workflow or release evidence.
 - Update [[file:../guide/cookbook.org][Cookbook]] when a supported usage pattern changes or a new pattern becomes part of the public contract.

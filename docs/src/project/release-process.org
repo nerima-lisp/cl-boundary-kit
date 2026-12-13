@@ -8,7 +8,7 @@
 
 3. Reconcile [[file:roadmap.org][Roadmap]] with the release scope so shipped items are removed, narrowed, or rewritten as future work instead of being left as if they were still merely planned.
 
-4. Update =README.md=, the relevant [[file:../guide/composition.org][Guide]] pages, [[file:../guide/cookbook.org][Cookbook]], [[file:../reference/compatibility.org][Verification]], and =examples/*.lisp= for any public contract change.
+4. Update =README.org=, the relevant [[file:../guide/composition.org][Guide]] pages, [[file:../guide/cookbook.org][Cookbook]], [[file:../reference/compatibility.org][Verification]], and =examples/*.lisp= for any public contract change.
 
 5. Run =sbcl --script run-tests.lisp= from a clean checkout state and confirm the executable documentation still matches reality.
 

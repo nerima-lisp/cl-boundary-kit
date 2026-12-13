@@ -43,7 +43,7 @@ nix flake check
 nix build .#docs
 #+end_src
 
-See [[https://nerima-lisp.github.io/cl-boundary-kit/project/development/][Development]] for the complete verification paths, including direct =sbcl --script run-tests.lisp= execution without Nix.
+See [[file:docs/src/project/development.org::*Running the Test Suite][Development]] for the complete verification paths, including direct =sbcl --script run-tests.lisp= execution without Nix.
 
 * Contributing
 Start with [[https://nerima-lisp.github.io/cl-boundary-kit/project/contributing/][Contributing]] for the supported workflow, validation expectations, and public-surface rules. Project governance, maintenance, and release policies are available in the [[https://nerima-lisp.github.io/cl-boundary-kit/][documentation]].

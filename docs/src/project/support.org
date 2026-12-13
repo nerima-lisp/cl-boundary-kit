@@ -3,7 +3,7 @@
 Use the repository issue tracker for:
 
 - reproducible bugs in the public API
-- documentation drift between =README.md=, examples, and behavior
+- documentation drift between =README.org=, examples, and behavior
 - missing or unclear verification guidance
 - narrowly scoped feature requests that fit the library goals
 

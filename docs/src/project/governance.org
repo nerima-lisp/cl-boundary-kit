@@ -22,7 +22,7 @@ When tradeoffs are unclear, the maintainer may decline or defer changes until a 
 * Contract Surface
 The project-level support and stability contract is defined by the checked-in artifacts below:
 
-- =README.md= for the project overview and entry point into the full documentation
+- =README.org= for the project overview and entry point into the full documentation
 - the [[file:../guide/composition.org][Guide]] pages for the supported public API surface
 - [[file:../reference/compatibility.org][Verification]] for checked verification workflows
 - [[file:contributing.org][Contributing]] for contributor workflow and test expectations

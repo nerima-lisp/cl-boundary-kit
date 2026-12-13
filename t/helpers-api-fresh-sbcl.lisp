@@ -61,7 +61,7 @@
     (documentation-fresh-sbcl-installation-lines)
     (string-lines
       (single-document-fenced-code-block
-        "docs/src/guide/cookbook.md"
+        "docs/src/guide/cookbook.org"
         start-section
         end-section
         "lisp"))))
@@ -76,47 +76,47 @@
         (nth
           0
           (document-fenced-code-blocks
-            "docs/src/getting-started.md"
-            "## Quick Start"
+            "docs/src/getting-started.org"
+            "* Quick Start"
             nil
             "lisp")))
       (string-lines
         (nth
           1
           (document-fenced-code-blocks
-            "docs/src/getting-started.md"
-            "## Quick Start"
+            "docs/src/getting-started.org"
+            "* Quick Start"
             nil
             "lisp")))))
   (documentation-fresh-sbcl-testing-repl-lines
    (string-lines
     (replace-substring
      (first (document-fenced-code-blocks
-             "docs/src/project/development.md" "## Running the Test Suite" nil "lisp"))
+             "docs/src/project/development.org" "* Running the Test Suite" nil "lisp"))
      "/path/to/cl-boundary-kit/"
      (namestring (repository-root)))))
   (documentation-fresh-sbcl-contributing-installation-lines
     (string-lines
       (replace-substring
         (nth-document-fenced-code-block
-          "docs/src/project/contributing.md"
-          "## Local Setup"
-          "## Change Guidelines"
+          "docs/src/project/contributing.org"
+          "* Local Setup"
+          "* Change Guidelines"
           "lisp"
           0)
         "/path/to/cl-boundary-kit/"
         (namestring (repository-root)))))
   (documentation-fresh-sbcl-cookbook-compose-boundaries-lines
     (documentation-fresh-sbcl-cookbook-lines
-      "## Compose Boundaries At The Application Edge"
-      "## Assert On Recorded Boundary Calls"))
+      "* Compose Boundaries At The Application Edge"
+      "* Assert On Recorded Boundary Calls"))
   (documentation-fresh-sbcl-cookbook-recorded-boundary-lines
     (documentation-fresh-sbcl-cookbook-lines
-      "## Assert On Recorded Boundary Calls"
-      "## Handle Unsupported Operations Explicitly"))
+      "* Assert On Recorded Boundary Calls"
+      "* Handle Unsupported Operations Explicitly"))
   (documentation-fresh-sbcl-cookbook-unsupported-operation-lines
     (documentation-fresh-sbcl-cookbook-lines
-      "## Handle Unsupported Operations Explicitly"
+      "* Handle Unsupported Operations Explicitly"
       nil)))
 
 (defmacro define-documentation-fresh-sbcl-form-groups (&rest groups)

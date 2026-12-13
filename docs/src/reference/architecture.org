@@ -37,12 +37,12 @@ Continuation-passing style is used where a boundary's own logic already threads 
 * File Responsibilities
 - =src/package.lisp= exports the supported public API
 - =src/protocols.lisp= defines the protocol contract
-- the subsystem implementation files under =src/= (for example =src/filesystem-*.lisp=, =src/env-classes.lisp=, =src/clock.lisp=, =src/random.lisp=, =src/uuid.lisp=, =src/temp-path.lisp=, =src/args.lisp=, =src/host-info.lisp=, =src/sleeper.lisp=, =src/console.lisp=, =src/system.lisp=, =src/kv.lisp=, =src/cache.lisp=, =src/secret.lisp=, =src/feature-flags.lisp=, =src/lock.lisp=, =src/semaphore.lisp=, =src/rate-limiter.lisp=, =src/scheduler.lisp=, =src/working-directory.lisp=, =src/dns.lisp=, =src/process*.lisp=, =src/network-*.lisp=, =src/logging.lisp=, =src/metrics.lisp=, =src/publisher.lisp=, =src/subscriber.lisp=, and =src/notifier.lisp=) each implement a subsystem-specific boundary; a subsystem whose implementation file grows past a focused size splits into that primary file plus a companion =-helpers=/=-methods= file (for example =src/env-helpers.lisp=, =src/console-methods.lisp=)
+- the subsystem implementation files under =src/= (for example =src/filesystem-*.lisp=, =src/env-classes.lisp=, =src/clock.lisp=, =src/random.lisp=, =src/uuid.lisp=, =src/temp-path.lisp=, =src/args.lisp=, =src/host-info.lisp=, =src/sleeper.lisp=, =src/console.lisp=, =src/system.lisp=, =src/kv.lisp=, =src/cache.lisp=, =src/secret.lisp=, =src/feature-flags.lisp=, =src/lock.lisp=, =src/semaphore.lisp=, =src/rate-limiter.lisp=, =src/scheduler.lisp=, =src/working-directory.lisp=, =src/dns.lisp=, =src/process*.lisp=, =src/network-*.lisp=, =src/logging.lisp=, =src/metrics.lisp=, =src/publisher.lisp=, =src/subscriber.lisp=, and =src/notifier.lisp=) each implement a subsystem-specific boundary; a subsystem whose implementation file grows past a focused size splits into that primary file plus a companion =-helpers= / =-methods= file (for example =src/env-helpers.lisp=, =src/console-methods.lisp=)
 - =src/core.lisp= provides shared boundary-context composition; =src/core-utilities.lisp= and =src/recording-boundary.lisp= hold the generic call-recording utilities and delegate-method macros every subsystem boundary builds on
 - =src/testing.lisp=, =src/testing-helpers.lisp=, =src/testing-queries.lisp=, and =src/testing-events.lisp= expose lightweight test assertions and recorded-call/event query helpers
 - =t/api-test.lisp=, the =t/api-doc-*-test.lisp= and =t/api-executable-docs-*-test.lisp= split suites, and =t/examples-test.lisp= protect documentation and example contracts
 
-Changes that move responsibilities across these layers should update this document, =README.md=, and the executable tests in the same change.
+Changes that move responsibilities across these layers should update this document, =README.org=, and the executable tests in the same change.
 
 * Change Constraints
 Architecture changes should be argued from:
