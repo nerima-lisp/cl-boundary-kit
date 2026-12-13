@@ -1,7 +1,7 @@
 ;;;; t/helpers-api-doc-search.lisp
 ;;;;
 ;;;; Shared document-search test-case data and the macros that expand it into
-;;;; individual test cases, split out of helpers-api-markdown.lisp.
+;;;; individual test cases, split out of helpers-api-org.lisp.
 
 (in-package #:cl-boundary-kit/test)
 
