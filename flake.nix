@@ -41,7 +41,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    orgsite.url = "github:nerima-lisp/orgsite/b322a68bd42651b1f94a67bf186da947ff5dada5";
+    orgsite.url = "github:nerima-lisp/orgsite/v0.1.0";
 
     treefmt-nix = {
       url = "github:numtide/treefmt-nix";
