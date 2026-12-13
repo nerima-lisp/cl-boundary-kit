@@ -1,5 +1,5 @@
 #+TITLE: cl-boundary-kit
-[[https://github.com/nerima-lisp/cl-boundary-kit/actions/workflows/ci.yml][[[https://github.com/nerima-lisp/cl-boundary-kit/actions/workflows/ci.yml/badge.svg?branch=main]] (CI)]] [[file:LICENSE][[[https://img.shields.io/badge/License-MIT-blue.svg]] (License: MIT)]] [[https://nerima-lisp.github.io/cl-boundary-kit/][[[https://img.shields.io/badge/docs-orgsite-2952cc]] (Documentation)]]
+[[https://github.com/nerima-lisp/cl-boundary-kit/actions/workflows/ci.yml][https://github.com/nerima-lisp/cl-boundary-kit/actions/workflows/ci.yml/badge.svg?branch=main]] [[file:LICENSE][https://img.shields.io/badge/License-MIT-blue.svg]] [[https://nerima-lisp.github.io/cl-boundary-kit/][https://img.shields.io/badge/docs-orgsite-2952cc]]
 
 =cl-boundary-kit= is a small Common Lisp library for making boundaries to the outside world explicit: protocol-first abstractions, recording wrappers, and deterministic test doubles for every external effect an application touches (filesystem, environment, clock, random, process, network, DNS, logging, metrics, key/value stores, caches, secrets, feature flags, locks, semaphores, rate limiting, scheduling, and publish/subscribe messaging). It is not an application framework, not a CLI framework, and not a generic utility grab bag.
 

@@ -8,7 +8,7 @@
                                  (uiop:directory-files (repository-pathname dir) "*.org"))
                                (list "docs/src/" "docs/src/guide/"
                                      "docs/src/reference/" "docs/src/project/")))))
-      (expect (not (null files)) :to-be-truthy)
+      (expect (>= (length files) 30) :to-be-truthy)
       (dolist (source files)
         (let ((text (uiop:read-file-string source)) (start 0))
           (loop for open = (search "[[file:" text :start2 start)
