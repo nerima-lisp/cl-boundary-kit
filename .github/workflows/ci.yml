@@ -41,7 +41,7 @@ jobs:
           cachix-auth-token: ${{ secrets.CACHIX_AUTH_TOKEN }}
 
       # Runs the SBCL test suite (checks.default), the treefmt formatting gate
-      # (checks.formatting), and the mkdocs --strict build (checks.docs).
+      # (checks.formatting), and the documentation build (checks.docs).
       #
       # NOT --all-systems: tried it, since the flake declares both
       # x86_64-linux and aarch64-darwin and bare `nix flake check` on this

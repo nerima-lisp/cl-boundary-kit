@@ -1,4 +1,4 @@
-;;;; t/helpers-api-markdown.lisp
+;;;; t/helpers-api-org.lisp
 
 (in-package #:cl-boundary-kit/test)
 
