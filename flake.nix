@@ -178,7 +178,7 @@
               })
             ];
           };
-          # TEST-SBCL and DEPS-SBCL are identical: every check and app loads
+          # TEST-SBCL and DEPS-SBCL are identical: every check loads
           # CL-BOUNDARY-KIT's own sources fresh from the checkout (via
           # ci-runner.lisp/run-tests.lisp) rather than through a pre-built
           # cl-boundary-kit package, so both only need CL-WEAVE and CL-PROLOG-KIT
@@ -307,7 +307,13 @@
         system:
         let
           pkgs = nixpkgs.legacyPackages.${system};
-          testSbcl = self.packages.${system}.test-sbcl;
+          testSbcl = pkgs.sbcl;
+          appRegistry = nixpkgs.lib.concatStringsSep ":" [
+            sourceRegistry
+            "${self.packages.${system}.cl-weave-runtime}//"
+            "${self.packages.${system}.cl-prolog-kit-runtime}//"
+            "${self.packages.${system}.cl-host-kit-runtime}//"
+          ];
           test = pkgs.writeShellApplication {
             name = "cl-boundary-kit-test";
             runtimeInputs = [
@@ -319,7 +325,7 @@
               trap 'rm -rf "$report_dir"' EXIT
               export HOME="$report_dir/home"
               mkdir -p "$HOME"
-              export CL_SOURCE_REGISTRY="${sourceRegistry}''${CL_SOURCE_REGISTRY:+:$CL_SOURCE_REGISTRY}"
+              export CL_SOURCE_REGISTRY="${appRegistry}''${CL_SOURCE_REGISTRY:+:$CL_SOURCE_REGISTRY}"
               export CL_BOUNDARY_KIT_REPORT="$report_dir/report.json"
               timeout --preserve-status -k 30 300 sbcl --script ${self}/nix/ci-runner.lisp
               cat "$CL_BOUNDARY_KIT_REPORT"
